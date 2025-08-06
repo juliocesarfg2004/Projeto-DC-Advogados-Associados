@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DC Advogados Associados - Contatos</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-[#1a2b4b]">
+    <!-- Cabeçalho -->
+    <header
+      class="bg-[#1a2b4b] py-[2.5rem] text-white flex justify-center border-b-[1.5rem] border-[#b68954]"
+    >
+      <div
+        class="w-[80%] flex flex-row justify-between items-center"
+      >
+        <img src="../assets/logo.png" alt="logo dc advogados" />
+        <nav>
+          <ul class="flex flex-row gap-[2.5rem]">
+            <li>
+              <a
+                class="text-[1.4rem] font-bold hover:text-[#b68954] hover:border-y-5 hover:border-[#b68954] hover:py-[0.7rem] hover:duration-[0.4s] hover:ease"
+                href="../index.html"
+                >Voltar para Home</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-[1.4rem] font-bold hover:text-[#b68954] hover:border-y-5 hover:border-[#b68954] hover:py-[0.7rem] hover:duration-[0.4s] hover:ease"
+                href="#"
+                >Contato</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!-- Formulário de Contato -->
+      <section class="bg-[#efefef] flex justify-center py-[6rem]">
+        <div class="w-[80%] flex flex-row justify-between items-center gap-[2rem]">
+          <div class="w-[50%] flex flex-col gap-[2rem]">
+            <h2 class="text-[#1a2b4b] text-[2.5rem] font-bold border-l-[0.5rem] border-[#b68954] px-[1rem] ">Contato</h2>
+            <p class=" text-[#1a2b4b] text-[1.4rem] font-[400]"> 
+              Entre em contato conosco para mais informações ou agendar uma
+              consulta. Estamos aqui para ajudar!
+            </p>
+            <div class="flex flex-col gap-[1.3rem]">
+              <div class="flex gap-[1rem] text-[#1a2b4b] text-[1.4rem] font-[400]">
+                <img src="../assets/telefone.png" alt="telefone" />
+                <p>(11) 9999-9999</p>
+              </div>
+              <div class="flex gap-[1rem] text-[#1a2b4b] text-[1.4rem] font-[400]">
+                <img src="../assets/email.png" alt="email" />
+                <p>dcadvogadosassociados@mail.com.br</p>
+              </div>
+              <div class="flex gap-[1rem] text-[#1a2b4b] text-[1.4rem] font-[400]">
+                <img class="px-[0.3rem]" src="../assets/pino.png" alt="Localização" />
+                <p>Avenida Monsenhor Pereira Mota, 2020, Sala 3005.</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <form class="bg-[#1a2b4b] text-white p-[2.5rem] flex flex-col justify-center items-center gap-[1rem] m-[5rem]">
+              <div>
+                <label class="flex" for="nome">Nome:</label>
+                <input class="bg-white text-black w-[400px] p-[1rem] m-[1rem] rounded-[0.5rem] text-[1.2rem] border-[3px solid white]"
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  placeholder="Digite aqui seu nome"
+                  required
+                />
+              </div>
+
+              <div>
+                <label class="flex" for="email">E-mail:</label>
+                <input class="bg-white text-black w-[400px] p-[1rem] m-[1rem] rounded-[0.5rem] text-[1.2rem] border-[3px solid white]"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Digite aqui seu email"
+                  required
+                />
+              </div>
+
+              <div>
+                <label class="flex" for="mensagem">Mensagem:</label>
+                <textarea
+                  class="bg-white text-black w-[400px] p-[1rem] m-[1rem] rounded-[0.5rem] text-[1.2rem] border-[3px solid white]"
+                  name="mensagem"
+                  id="mensagem"
+                  placeholder="Digite aqui sua mensagem"
+                  rows="4"
+                  cols="20"
+                ></textarea>
+              </div>
+              <div class="w-[100%] flex justify-end">
+                <button class="flex flex-col bg-[#b68954] w-[200px] p-[1rem] m-[1rem, 0] rounded-[0.5rem] text-[1.2rem] text-white cursor-pointer" type="submit">Enviar</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Rodapé -->
+    <footer class="bg-[#b68954] text-center text-[1.3rem] text-white py-[3rem]">Desenvolvido por Dev. Júlio César - 2025 &copy;</footer>
+  </body>
+</html>
